@@ -68,23 +68,28 @@ selection was used).
 When multiple structures were provided, the user can switch between those using the select box.
 
 ## Visualization modes
-ACC II features fast LiteMol viewer to visualize calculated charges. There are three standard modes
-the user can select – balls-and-sticks, cartoon, and surface – see example (1F16):
+ACC II features fast Molstar viewer to visualize calculated charges. There are three standard modes
+the user can select – Balls and sticks, Cartoon, and Surface – see example (1F16):
+
+**TODO**
+> Figure 1
+
 Default is determined from the structure itself. Note that to visualize mmCIF files, they must
-contain _atom_sites category (chemical components won’t work).
+contain `_atom_sites category` (chemical components won’t work).
 
 ## Coloring options
-Atoms are colored by charges by default – red for negative charges, blue for positive ones. When
+Atoms are colored by charges by default – red for negative and blue for positive charges. When
 relative coloring is selected, the range for the colors is adjusted automatically based on the largest
-absolute value of a charge computed. To have comparable colors between different structures, absolute
+absolute value of a charge computed **TODO**. To have comparable colors between different structures, absolute
 coloring should be used instead.
+
 In cartoon mode, the color of individual residue is determined according to the sum of charges of
 all the comprised atoms. In surface mode, the point on the surface of the molecule is colored according
 to the nearest atom. Alternatively, coloring by charges can be disabled – colors are selected based on
 the elements.
 
 ## Downloading data
-The charges are available in three formats – plain text, Mol2, and PQR. Plain text is present for all the
+The charges are available in four formats – plain text, Mol2, PQR, and mmCIF. Plain text and mmCIF are present for all the
 inputs, PQR when input contains structures with chain specification (most likely protein) and Mol2
 otherwise (small molecules).
 

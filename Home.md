@@ -1,3 +1,11 @@
+<div align="center">
+  <br>
+  <br>
+  <a href="https://github.com/MergunFrimen/AtomicChargeCalculator2"><img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/b36aff2f6932a4ab9c24e8d54eec01992cd5261a/resources/acc2_logo.png" alt="ACC2 logo" width="225"></a>
+  <br>
+  <br>
+</div>
+
 # Overview
 
 Atomic Charge Calculator II (ACC II) is a web application providing a user interface for the com-

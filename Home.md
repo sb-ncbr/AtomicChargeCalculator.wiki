@@ -36,13 +36,13 @@ Specification of input formal charges differs among supported file formats, ACC 
 lowing:
 
 - **SDF** M CHG lines for MOL V2000; for MOL V3000 the charge is read from CHG property of ATOM records.
-See the documentation of the format.
-- **PDB*** Columns 79-80 of the ATOM record.
-- **mmCIF*** _atom_site.pdbx_formal_charge record; or _chem_comp.pdbx_formal_charge record in
+See the [documentation](https://www.daylight.com/meetings/mug05/Kappler/ctfile.pdf) of the format.
+- **PDB*** Columns 79-80 of the [ATOM record](https://www.wwpdb.org/documentation/file-format-content/format33/sect9.html#ATOM).
+- **mmCIF*** [_atom_site.pdbx_formal_charge](https://mmcif.wwpdb.org/dictionaries/mmcif_pdbx_v50.dic/Items/_atom_site.pdbx_formal_charge.html) record; or [_chem_comp.pdbx_formal_charge](https://mmcif.wwpdb.org/dictionaries/mmcif_pdbx_v50.dic/Items/_chem_comp.pdbx_formal_charge.html) record in
 case of chemical components.
 - **Mol2** Not supported.
 
-\* Read using the GEMMI library.
+*\* Read using the [GEMMI](https://gemmi.readthedocs.io/en/latest/) library.*
 
 # Computation settings
 
@@ -57,7 +57,7 @@ are preferred over the 2D ones. When input contains protein structures, paramete
 used (this is the case for EEM having the most parameters to choose from).
 
 All the methods and parameters have direct links to the original publications. The theoretical
-background of the methods is summarized in the standalone document. For easy identification, the
+background of the methods is summarized in the standalone [PDF document](https://acc2.ncbr.muni.cz/static/methods.pdf). For easy identification, the
 name of the parameters used in a publication is enclosed in the brackets.
 
 # Results

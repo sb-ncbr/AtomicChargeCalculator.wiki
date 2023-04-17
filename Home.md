@@ -93,9 +93,9 @@ Default is determined from the structure itself. Note that to visualize mmCIF fi
 contain `_atom_sites category` (chemical components won’t work).
 
 ## Coloring options
-Atoms are colored by charges by default – red for negative and blue for positive charges. When
+Atoms are colored by charges by default – red for negative charges, blue for positive ones. When
 relative coloring is selected, the range for the colors is adjusted automatically based on the largest
-absolute value of a charge computed **TODO**. To have comparable colors between different structures, absolute
+absolute value of a charge computed. To have comparable colors between different structures, absolute
 coloring should be used instead.
 
 In cartoon mode, the color of individual residue is determined according to the sum of charges of
@@ -104,9 +104,7 @@ to the nearest atom. Alternatively, coloring by charges can be disabled – colo
 the elements.
 
 ## Downloading data
-The charges are available in four formats – plain text, Mol2, PQR, and mmCIF. Plain text and mmCIF are present for all the
-inputs, PQR when input contains structures with chain specification (most likely protein) and Mol2
-otherwise (small molecules).
+The charges are available in four formats – plain text, Mol2, PQR, and mmCIF. Plain text and mmCIF are present for all the inputs, PQR when input contains structures with chain specification (most likely protein) and Mol2 otherwise (small molecules).
 
 # Browser compatibility
 

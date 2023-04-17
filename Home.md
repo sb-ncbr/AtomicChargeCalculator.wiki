@@ -70,14 +70,24 @@ name of the parameters used in a publication is enclosed in the brackets.
 The final page features the visualization of the charges and the possibility to download calculated
 charges. At the top, it states which method and parameters were used (useful when the automatic
 selection was used).
+
 When multiple structures were provided, the user can switch between those using the select box.
+
+<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/computation_results.png" alt="" height="70%" />
+
 
 ## Visualization modes
 ACC II features fast Molstar viewer to visualize calculated charges. There are three standard modes
 the user can select – Balls and sticks, Cartoon, and Surface – see example (1F16):
 
-**TODO**
-> Figure 1
+<br>
+
+<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_bas.png" alt="" width="33%" />
+<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_cartoon.png" alt="" width="33%" />
+<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_surface.png" alt="" width="33%" />
+
+<br>
+<br>
 
 Default is determined from the structure itself. Note that to visualize mmCIF files, they must
 contain `_atom_sites category` (chemical components won’t work).

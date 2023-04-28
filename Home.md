@@ -8,18 +8,13 @@
 
 # Overview
 
-Atomic Charge Calculator II (ACC II) is a web application providing a user interface for the com-
-putation of partial atomic charges. The application consists of three pages – main introductory one,
-computation setup, and visualization of the results.
+Atomic Charge Calculator II (ACC II) is a web application providing a user interface for the computation of partial atomic charges. The application consists of three pages – main introductory one, computation setup, and visualization of the results.
 
 # Main page
 
-The main page offers a possibility to upload your own structure (in one of the supported formats: SDF,
-PDB, Mol2, and mmCIF).
+The main page offers a possibility to upload your own structure (in one of the supported formats: SDF, Mol2, PDB, and mmCIF).
 
-Clicking on `Compute charges` button will automatically select the most appropriate method,
-executes the computation and redirects to the Results page. `Setup computation` can be used for
-manually selecting the method and parameters.
+Clicking on `Compute charges` button will automatically select the most appropriate method, executes the computation and redirects to the Results page. `Setup computation` can be used for manually selecting the method and parameters.
 
 <img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/upload_structure.png" alt="" height="70%" />
 
@@ -50,28 +45,20 @@ case of chemical components.
 
 # Computation settings
 
-Based on the molecules provided (in all files), methods and parameters that are suitable for all struc-
-tures are displayed. The parameter set is suitable for a given input if it covers all the atomic types
-contained in input files. A method is suitable if it has at least one suitable set of parameters; or uses no parameters. Additionally, some methods (namely ABEEM, DelRe, DENR, KCM, MGC) might be
-omitted if the input contains at least one big molecule, i.e., having over 20,000 atoms.
+Based on the molecules provided (in all files), methods and parameters that are suitable for all structures are displayed. The parameter set is suitable for a given input if it covers all the atomic types contained in input files. A method is suitable if it has at least one suitable set of parameters; or uses no parameters. Additionally, some methods (namely ABEEM, DelRe, DENR, KCM, MGC) might be omitted if the input contains at least one big molecule, i.e., having over 20,000 atoms.
 
-Automatic selection works in a same manner. After initial filtering described above, 3D methods
-are preferred over the 2D ones. When input contains protein structures, parameters for proteins are
-used (this is the case for EEM having the most parameters to choose from).
+Automatic selection works in a same manner. After initial filtering described above, 3D methods are preferred over the 2D ones. When input contains protein structures, parameters for proteins are used this is the case for EEM having the most parameters to choose from).
 
 <img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/computation_settings.png" alt="" height="70%" />
 
-All the methods and parameters have direct links to the original publications. The theoretical
-background of the methods is summarized in the standalone [PDF document](https://acc2.ncbr.muni.cz/static/methods.pdf). For easy identification, the
-name of the parameters used in a publication is enclosed in the brackets.
+All the methods and parameters have direct links to the original publications. The theoretical background of the methods is summarized in the standalone [PDF document](https://acc2.ncbr.muni.cz/static/methods.pdf). For easy identification, the name of the parameters used in a publication is enclosed in the brackets.
 
 # Results
 
 The final page features the visualization of the charges and the possibility to download calculated
-charges. At the top, it states which method and parameters were used (useful when the automatic
-selection was used).
+charges. At the top, it states which method and parameters were used (useful when the automatic selection was used).
 
-When multiple structures were provided, the user can switch between those using the select box.
+To switch between multiple structures or charges, the user can use the select box.
 
 <img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/computation_results.png" alt="" height="70%" />
 

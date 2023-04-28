@@ -98,7 +98,7 @@ The charges are available in four formats – plain text, Mol2, PQR, and mmCIF. 
 | ------- | ---------- | ------ | ------- | ---- | ------ |
 | Linux   | Arch Linux |        |         | n/a  | n/a    |
 | Windows | 10         |        |         |      | n/a    |
-| macOS   | n/a        | n/a    | n/a     | n/a  | n/a    |
+| macOS   |            |        |         |      |        |
 
 # Bug reporting
 

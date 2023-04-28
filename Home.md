@@ -69,9 +69,9 @@ the user can select – Balls and sticks, Cartoon, and Surface – see example (
 
 <br>
 
-<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_bas.png" alt="" width="33%" />
-<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_cartoon.png" alt="" width="33%" />
-<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_surface.png" alt="" width="33%" />
+<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_bas.png" alt="bas" width="33%" />
+<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_cartoon.png" alt="cartoon" width="33%" />
+<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/e01cfd9d4dda45cbd1d151efb7e66d8c78f35174/resources/github-images/1F16_surface_smooth.png" alt="surface" width="33%" />
 
 <br>
 <br>
@@ -94,11 +94,11 @@ The charges are available in four formats – plain text, Mol2, PQR, and mmCIF. 
 
 # Browser compatibility
 
-| OS         | Version | Chrome | Firefox | Edge | Safari |
-| ---------- | ------- | ------ | ------- | ---- | ------ |
-| Linux      | TODO    | TODO   | TODO    | TODO | TODO   |
-| Windows 10 | TODO    | TODO   | TODO    | TODO | TODO   |
-| macOS      | TODO    | TODO   | TODO    | TODO | TODO   |
+| OS      | Version    | Chrome | Firefox | Edge | Safari |
+| ------- | ---------- | ------ | ------- | ---- | ------ |
+| Linux   | Arch Linux |        |         | n/a  | n/a    |
+| Windows | 10         |        |         |      | n/a    |
+| macOS   | n/a        | n/a    | n/a     | n/a  | n/a    |
 
 # Bug reporting
 

@@ -49,7 +49,7 @@ Based on the molecules provided (in all files), methods and parameters that are 
 
 Automatic selection works in a same manner. After initial filtering described above, 3D methods are preferred over the 2D ones. When input contains protein structures, parameters for proteins are used this is the case for EEM having the most parameters to choose from).
 
-<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/computation_settings.png" alt="" height="70%" />
+<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/2386b44f682b98c3a0e614631e7c0a7d07728f3e/resources/github-images/computation_settings.png" alt="" height="70%" />
 
 All the methods and parameters have direct links to the original publications. The theoretical background of the methods is summarized in the standalone [PDF document](https://acc2.ncbr.muni.cz/static/methods.pdf). For easy identification, the name of the parameters used in a publication is enclosed in the brackets.
 
@@ -76,12 +76,11 @@ the user can select – Balls and sticks, Cartoon, and Surface – see example (
 <br>
 <br>
 
-Default is determined from the structure itself. Note that to visualize mmCIF files, they must
-contain `_atom_sites category` (chemical components won’t work).
+Default is determined from the structure itself.
+Note that to visualize mmCIF files, they must contain `_atom_sites category` (chemical components won’t work).
 
 ## Coloring options
-Atoms are colored by charges by default – red for negative charges, blue for positive ones. When
-relative coloring is selected, the range for the colors is adjusted automatically based on the largest
+Atoms are colored by charges by default – red for negative charges, blue for positive ones. When relative coloring is selected, the range for the colors is adjusted automatically based on the largest
 absolute value of a charge computed. To have comparable colors between different structures, absolute
 coloring should be used instead.
 

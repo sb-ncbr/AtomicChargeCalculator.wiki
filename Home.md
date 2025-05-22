@@ -1,28 +1,30 @@
 <div align="center">
   <br>
   <br>
-  <a href="https://github.com/MergunFrimen/AtomicChargeCalculator2"><img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/acc2_logo.png" alt="ACC2 logo" width="225"></a>
+  <a href="https://github.com/sb-ncbr/AtomicChargeCalculator2"><img src="https://github.com/sb-ncbr/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/acc2_logo.png" alt="ACC2 logo" width="225"></a>
   <br>
   <br>
 </div>
 
 # Overview
 
-Atomic Charge Calculator II (ACC II) is a web application providing a user interface for the computation of partial atomic charges. The application consists of three pages – main introductory one, computation setup, and visualization of the results.
+Atomic Charge Calculator II (ACC II) is a web application providing a user interface for the computation of partial atomic charges. The application consists of five pages – main introductory one, computation setup, visualization of the results, listing of uploaded files, and listing of previous calculations.
 
 # Main page
 
-The main page offers a possibility to upload your own structure (in one of the supported formats: SDF, Mol2, PDB, and mmCIF).
+The main page offers a possibility to upload your own structures (in one of the supported formats: SDF, Mol2, PDB, and mmCIF).
 
-Clicking on `Compute charges` button will automatically select the most appropriate method, executes the computation and redirects to the Results page. `Setup computation` can be used for manually selecting the method and parameters.
+Clicking on the `Compute charges` button will automatically select the most appropriate method, execute the computation and redirect to the Results page. `Setup computation` can be used for manually selecting the method and parameters. Additionally, there are three advanced settings to choose from:
+- `Read HETATM` - Read HETATM records from PDB/mmCIF files (enabled by default).
+- `Ignore Water` - Discard water molecules from PDB/mmCIF files (disabled by default).
+- `Permissive Types` - Use similar parameters for similar atom/bond types if no exact match is found (enabled by default).
 
-<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/upload_structure.png" alt="" height="70%" />
+![compute](https://github.com/user-attachments/assets/f782d58e-a68a-48e1-a913-1fa5b76ea4c9)
 
 ## Input files notes
-A size of input file is limited to 10 MB.
-Input file can be zipped.
+A size of input file is limited to 50 MB.
 - **PDB, mmCIF**: When file contains multiple models, only the first one is used for computation. All
-atoms (including HETATM) atoms are considered.
+atoms are considered.
 - **SDF**: Both MOL V2000 and V3000 are supported.
 
 ## How to set input charge values
@@ -47,58 +49,63 @@ case of chemical components.
 
 Based on the molecules provided (in all files), methods and parameters that are suitable for all structures are displayed. The parameter set is suitable for a given input if it covers all the atomic types contained in input files. A method is suitable if it has at least one suitable set of parameters; or uses no parameters. Additionally, some methods (namely ABEEM, DelRe, DENR, KCM, MGC) might be omitted if the input contains at least one big molecule, i.e., having over 20,000 atoms.
 
-Automatic selection works in a same manner. After initial filtering described above, 3D methods are preferred over the 2D ones. When input contains protein structures, parameters for proteins are used this is the case for EEM having the most parameters to choose from).
+Automatic selection works in the same manner. After initial filtering described above, 3D methods are preferred over the 2D ones. When input contains protein structures, parameters for proteins are used (this is the case for EEM, which has the most parameters to choose from).
 
-<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/2386b44f682b98c3a0e614631e7c0a7d07728f3e/resources/github-images/computation_settings.png" alt="" height="70%" />
+![setup](https://github.com/user-attachments/assets/e063b119-2547-416f-96ca-f0b35b308046)
 
-All the methods and parameters have direct links to the original publications. The theoretical background of the methods is summarized in the standalone [PDF document](https://acc2.ncbr.muni.cz/static/methods.pdf). For easy identification, the name of the parameters used in a publication is enclosed in the brackets.
+All the methods and parameters have direct links to the original publications. The theoretical background of the methods is summarised in the standalone [PDF document](https://acc2.ncbr.muni.cz:8443/methods.pdf). For easy identification, the name of the parameters used in a publication is enclosed in brackets.
 
 # Results
 
-The final page features the visualization of the charges and the possibility to download calculated
-charges. At the top, it states which method and parameters were used (useful when the automatic selection was used).
+The final page features the visualisation of the charges and the possibility to download the calculated charges. At the top, it states which method and parameters were used (useful when the automatic selection was used).
 
 To switch between multiple structures or charges, the user can use the select box.
 
-<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/computation_results.png" alt="" height="70%" />
+![results-select](https://github.com/user-attachments/assets/a4c0d168-5d36-4d20-8921-f9ede2864c83)
 
-
-## Visualization modes
-ACC II features fast Molstar viewer to visualize calculated charges. There are three standard modes
-the user can select – Balls and sticks, Cartoon, and Surface – see example (1F16):
+## Visualisation modes
+ACC II features a fast Molstar viewer to visualise calculated charges. There are three standard modes the user can select – Balls and sticks, Cartoon, and Surface – see example (1F16):
 
 <br>
 
-<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_bas.png" alt="bas" width="33%" />
-<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_cartoon.png" alt="cartoon" width="33%" />
-<img src="https://github.com/MergunFrimen/AtomicChargeCalculator2/blob/e01cfd9d4dda45cbd1d151efb7e66d8c78f35174/resources/github-images/1F16_surface_smooth.png" alt="surface" width="33%" />
+<img src="https://github.com/sb-ncbr/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_bas.png" alt="bas" width="33%" />
+<img src="https://github.com/sb-ncbr/AtomicChargeCalculator2/blob/a0dc907ed85d91e2e2eecf0badaa9b33efe3b856/resources/github-images/1F16_cartoon.png" alt="cartoon" width="33%" />
+<img src="https://github.com/sb-ncbr/AtomicChargeCalculator2/blob/e01cfd9d4dda45cbd1d151efb7e66d8c78f35174/resources/github-images/1F16_surface_smooth.png" alt="surface" width="33%" />
 
 <br>
 <br>
 
-Default is determined from the structure itself.
-Note that to visualize mmCIF files, they must contain `_atom_sites category` (chemical components won’t work).
+The default is determined by the structure itself.
+Note that to visualise mmCIF files, they must contain `_atom_sites category` (chemical components won’t work).
 
-## Coloring options
-Atoms are colored by charges by default – red for negative charges, blue for positive ones. When relative coloring is selected, the range for the colors is adjusted automatically based on the largest
-absolute value of a charge computed. To have comparable colors between different structures, absolute
-coloring should be used instead.
+## Colouring options
+Atoms are colored by charges by default – red for negative charges, blue for positive ones. When relative colouring is selected, the range for the colours is adjusted automatically based on the largest absolute value of a charge computed. To have comparable colours between different structures, absolute colouring should be used instead.
 
-In cartoon mode, the color of individual residue is determined according to the sum of charges of
-all the comprised atoms. In surface mode, the point on the surface of the molecule is colored according
-to the nearest atom. Alternatively, coloring by charges can be disabled – colors are selected based on
-the elements.
+In cartoon mode, the colour of individual residues is determined according to the sum of charges of all the atoms comprising them. In surface mode, the point on the surface of the molecule is colored according to the nearest atom. Alternatively, colouring by charges can be disabled – colours are selected based on the elements.
 
 ## Downloading data
 The charges are available in four formats – plain text, Mol2, PQR, and mmCIF. Plain text and mmCIF are present for all the inputs, PQR when input contains structures with chain specification (most likely protein) and Mol2 otherwise (small molecules).
 
-# Browser compatibility
+# File management
+After logging in, the user is able to filter, search, delete, and download the uploaded files or upload new ones until the quota is reached. 
+![file-management](https://github.com/user-attachments/assets/47b3ea44-0262-4b59-84d0-8d5c65610d3d)
 
-| OS      | Version    | Chrome | Firefox | Edge | Safari |
-| ------- | ---------- | ------ | ------- | ---- | ------ |
-| Linux   | Arch Linux | 111    | 112     | n/a  | n/a    |
-| Windows | 10         | 11     | 112     | 112  | n/a    |
-| macOS   |            |        |         |      |        |
+Additionally, the user can select files and trigger a computation (same as on the [Main page](#main-page)) via dialog.
+![file-management-compute](https://github.com/user-attachments/assets/eeee9a2a-5c15-4ccf-85c0-603169ae2883)
+
+# Calculation management
+The calculation management page provides the ability to view, download, and delete previous calculations. Calculations are also limited by quota. Hovering over calculation or file badges will show additional information.
+![calculation-management](https://github.com/user-attachments/assets/c0949ac3-51f5-4098-bea5-fd1d40cce1ba)
+
+# Miscelaneous
+Hovering over *info* icon will show additional information.
+
+![image](https://github.com/user-attachments/assets/713e42a5-9b03-48f1-9c5d-89d700f8d87f)
+
+Hovering over titles on Main page and clicking the *paperclip* icon will copy url of the page section to the clipboard.
+
+![image](https://github.com/user-attachments/assets/4e2e1bac-658c-4567-aa5e-f66b74472284)
+
 
 # Bug reporting
 

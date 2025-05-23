@@ -8,7 +8,7 @@
 
 # Overview
 
-Atomic Charge Calculator II (ACC II) is a web application providing a user interface for the computation of partial atomic charges. The application consists of five pages – main introductory one, computation setup, visualization of the results, listing of uploaded files, and listing of previous calculations.
+Atomic Charge Calculator II (ACC II) is a web application providing a user interface for the computation of partial atomic charges. The application consists of five pages – the main introductory one, computation setup, visualisation of the results, listing of uploaded files, and listing of previous calculations.
 
 # Main page
 
@@ -22,8 +22,8 @@ Clicking on the `Compute charges` button will automatically select the most appr
 ![compute](https://github.com/user-attachments/assets/f782d58e-a68a-48e1-a913-1fa5b76ea4c9)
 
 ## Input files notes
-A size of input file is limited to 50 MB.
-- **PDB, mmCIF**: When file contains multiple models, only the first one is used for computation. All
+The size of the input file is limited to 50 MB.
+- **PDB, mmCIF**: When the file contains multiple models, only the first one is used for computation. All
 atoms are considered.
 - **SDF**: Both MOL V2000 and V3000 are supported.
 
@@ -47,7 +47,7 @@ case of chemical components.
 
 # Computation settings
 
-Based on the molecules provided (in all files), methods and parameters that are suitable for all structures are displayed. The parameter set is suitable for a given input if it covers all the atomic types contained in input files. A method is suitable if it has at least one suitable set of parameters; or uses no parameters. Additionally, some methods (namely ABEEM, DelRe, DENR, KCM, MGC) might be omitted if the input contains at least one big molecule, i.e., having over 20,000 atoms.
+Based on the molecules provided (in all files), methods and parameters that are suitable for all structures are displayed. The parameter set is suitable for a given input if it covers all the atomic types contained in the input files. A method is suitable if it has at least one suitable set of parameters; or uses no parameters. Additionally, some methods (namely ABEEM, DelRe, DENR, KCM, MGC) might be omitted if the input contains at least one big molecule, i.e., having over 20,000 atoms.
 
 Automatic selection works in the same manner. After initial filtering described above, 3D methods are preferred over the 2D ones. When input contains protein structures, parameters for proteins are used (this is the case for EEM, which has the most parameters to choose from).
 
@@ -97,12 +97,12 @@ Additionally, the user can select files and trigger a computation (same as on th
 The calculation management page provides the ability to view, download, and delete previous calculations. Calculations are also limited by quota. Hovering over calculation or file badges will show additional information.
 ![calculation-management](https://github.com/user-attachments/assets/c0949ac3-51f5-4098-bea5-fd1d40cce1ba)
 
-# Miscelaneous
+# Miscellaneous
 Hovering over *info* icon will show additional information.
 
 ![image](https://github.com/user-attachments/assets/713e42a5-9b03-48f1-9c5d-89d700f8d87f)
 
-Hovering over titles on Main page and clicking the *paperclip* icon will copy url of the page section to the clipboard.
+Hovering over titles on the Main page and clicking the *paperclip* icon will copy the URL of the page section to the clipboard.
 
 ![image](https://github.com/user-attachments/assets/4e2e1bac-658c-4567-aa5e-f66b74472284)
 

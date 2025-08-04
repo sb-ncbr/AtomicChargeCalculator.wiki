@@ -109,4 +109,4 @@ Hovering over titles on the Main page and clicking the *paperclip* icon will cop
 
 # Bug reporting
 
-If you encounter an error, please send a report to krab1k@mail.muni.cz or open a [GitHub issue](https://github.com/sb-ncbr/AtomicChargeCalculator2/issues). Thank you!
+If you encounter an error, please send a report to tomas.racek@muni.cz or open a [GitHub issue](https://github.com/sb-ncbr/AtomicChargeCalculator/issues). Thank you!

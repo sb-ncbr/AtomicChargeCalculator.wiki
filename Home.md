@@ -78,8 +78,10 @@ In cartoon mode, the colour of individual residues is determined according to th
 ## Downloading data
 The charges are available in four formats – plain text, Mol2, PQR, and mmCIF. Plain text and mmCIF are present for all the inputs, PQR when the input contains structures with chain specification (most likely protein) and Mol2 otherwise (small molecules).
 
+ACC III stores charges in custom mmCIF categories. For a complete reference, see the [extension dictionary](https://github.com/sb-ncbr/charges-schema).
+
 # File management
-After logging in, the user can filter, search, delete, and download uploaded files or upload new ones until the quota is reached. 
+After logging in, the user can filter, search, delete, and download uploaded files, or upload new ones until the quota is reached. 
 ![file-management](https://github.com/user-attachments/assets/47b3ea44-0262-4b59-84d0-8d5c65610d3d)
 
 Additionally, the user can select files and trigger a computation (similar to the process on the [Main page](#main-page)) through a dialogue.

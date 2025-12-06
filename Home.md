@@ -91,6 +91,74 @@ Additionally, the user can select files and trigger a computation (similar to th
 The calculation management page allows you to view, download, and delete previous calculations. Calculations are also limited by quota. Hovering over calculation or file badges will show additional information.
 ![calculation-management](https://github.com/user-attachments/assets/c0949ac3-51f5-4098-bea5-fd1d40cce1ba)
 
+# API
+
+For programmatic access, the ACC III API can be used. Below, we demonstrate the typical workflow for ACC III. See the [complete interactive documentation](https://acc.biodata.ceitec.cz/api/docs) containing a thorough description.
+
+Certain operations (e.g., calculating partial atomic charges) require users to upload the necessary input files. If the upload is successful, users receive hashes of the file’s contents. These hashes can be referenced in subsequent operations. Additionally, successful charge calculations have a unique identifier (UUID), which is used to download an archive with results.
+
+The following example uses `curl` to illustrate example HTTP requests for the abovementioned operations. Here, we upload multiple files simultaneously by specifying the -F option (form value) for each.
+
+```bash
+curl -X POST 'https://acc.biodata.ceitec.cz/api/v1/files/upload' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: multipart/form-data' \
+  -F 'files=@molecule1.sdf' \
+  -F 'files=@molecule2.pdb'
+
+# response
+{
+  "success": true,
+  "data": [
+    {
+      "file": "molecule1.sdf",
+      "fileHash": "..."
+    },
+    {
+      "file": "molecule2.pdb",
+      "fileHash": "..."
+    }
+  ]
+}
+
+
+```
+
+The calculation of partial atomic charges usually follows. Users need to provide configurations, file hashes and settings parameters.
+
+```bash
+curl -X POST 'https://acc.biodata.ceitec.cz/api/v1/charges/calculate' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "configs": [
+    {
+      "method": "veem",
+      "parameters": null
+    }
+  ],
+  "fileHashes": [
+    "<fileHash1>",
+    "<fileHash2>"
+  ],
+  "settings": {
+    "readHetatm": true,
+    "ignoreWater": false,
+    "permissiveTypes": true
+  }
+}'
+
+# response
+{
+  "success": true,
+  "data": "f99e6e4a-b3d7-437b-b9bc-7e71cd9b7dbe"
+}
+
+```
+
+
+
+
 # Miscellaneous
 Hovering over the *info* icon will show additional information.
 

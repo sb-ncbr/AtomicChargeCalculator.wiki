@@ -112,11 +112,11 @@ curl -X POST 'https://acc.biodata.ceitec.cz/api/v1/files/upload' \
   "data": [
     {
       "file": "molecule1.sdf",
-      "fileHash": "..."
+      "fileHash": "<fileHash1>"
     },
     {
       "file": "molecule2.pdb",
-      "fileHash": "..."
+      "fileHash": "<fileHash2>"
     }
   ]
 }
@@ -151,13 +151,17 @@ curl -X POST 'https://acc.biodata.ceitec.cz/api/v1/charges/calculate' \
 # response
 {
   "success": true,
-  "data": "f99e6e4a-b3d7-437b-b9bc-7e71cd9b7dbe"
+  "data": "<comp_id>"
 }
-
 ```
 
+Finally, we can download the charges in a zip format, substituting `<comp_id>`:
 
-
+```bash
+curl -X GET 'https://acc.biodata.ceitec.cz/api/v1/files/download/computation/<comp_id>' \
+  -H 'accept: application/zip' \
+  -o charges.zip
+```
 
 # Miscellaneous
 Hovering over the *info* icon will show additional information.

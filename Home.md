@@ -14,7 +14,7 @@ Clicking on the `Compute charges` button will automatically select the most appr
 ![compute](https://github.com/user-attachments/assets/f782d58e-a68a-48e1-a913-1fa5b76ea4c9)
 
 ## Input files notes
-The size of the input file is limited to 50 MB.
+The input file size is limited to 50 MB.
 - **PDB, mmCIF**: When the file contains multiple models, only the first one is used for computation. All
 atoms are considered.
 - **SDF**: Both MOL V2000 and V3000 are supported.
@@ -71,9 +71,9 @@ The default is determined by the structure itself.
 Note that to visualise mmCIF files, they must contain `_atom_sites category` (chemical components won’t work).
 
 ## Colouring options
-Atoms are coloured by charge by default – red for negative charges and blue for positive ones. When relative colouring is selected, the colour range is adjusted automatically based on the largest absolute value of the charge computed. To have comparable colours between different structures, absolute colouring should be used instead.
+Atoms are coloured by charge by default – red for negative charges and blue for positive ones.
 
-In cartoon mode, the colour of individual residues is determined according to the sum of charges of all the atoms comprising them. In surface mode, the point on the surface of the molecule is colored according to the nearest atom. Alternatively, colouring by charges can be disabled – colours are selected based on the elements.
+In cartoon mode, the colour of individual residues is determined according to the sum of charges of all the atoms comprising them. In surface mode, the point on the surface of the molecule is coloured according to the nearest atom. Alternatively, colouring by charges can be disabled – colours are selected based on the elements.
 
 ## Downloading data
 The charges are available in four formats – plain text, Mol2, PQR, and mmCIF. Plain text and mmCIF are present for all the inputs, PQR when the input contains structures with chain specification (most likely protein) and Mol2 otherwise (small molecules).

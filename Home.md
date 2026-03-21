@@ -162,16 +162,6 @@ curl -X GET 'https://acc.biodata.ceitec.cz/api/v1/files/download/computation/<co
   -H 'accept: application/zip' \
   -o charges.zip
 ```
-
-# Miscellaneous
-Hovering over the *info* icon will show additional information.
-
-![image](https://github.com/user-attachments/assets/713e42a5-9b03-48f1-9c5d-89d700f8d87f)
-
-Hovering over titles on the Main page and clicking the *paperclip* icon will copy the URL of the page section to the clipboard.
-
-![image](https://github.com/user-attachments/assets/4e2e1bac-658c-4567-aa5e-f66b74472284)
-
 # Limitations
 
 ## Protonation
@@ -184,8 +174,6 @@ Since ACC III is not limited to a specific class of molecules, it does not autom
 
 ## Usage limits
 To ensure stable and fair access for all users, the public web API is subject to reasonable usage limits. Users requiring large-scale calculations are encouraged to use [ChargeFW2](https://github.com/sb-ncbr/ChargeFW2) locally.
-
-
 
 # Bug reporting
 

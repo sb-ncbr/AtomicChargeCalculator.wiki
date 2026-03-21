@@ -172,6 +172,16 @@ Hovering over titles on the Main page and clicking the *paperclip* icon will cop
 
 ![image](https://github.com/user-attachments/assets/4e2e1bac-658c-4567-aa5e-f66b74472284)
 
+# Limitations
+
+## Protonation
+
+Since ACC III is not limited to a specific class of molecules, it does not automatically protonate input structures. Protonation strongly depends on molecular context and chemical environment, and a reliable general solution is not feasible for arbitrary molecular systems. Therefore, users must provide correctly protonated structures prior to charge calculation. While specialised tools can address protonation for well-defined molecule classes, such assumptions cannot be safely generalised in ACC III. Based on our experience, we recommend protonating the structure using the following tools:
+
+* *Hydride* ([https://hydride.biotite-python.org/](https://hydride.biotite-python.org/)) is a versatile command-line tool that supports all formats compatible with ACC III. Its main limitation is limited support for pH-dependent protonation. Hydride adds pH-dependent hydrogens only to standard amino acids in proteins, and protonation states are determined solely by comparing residue pKa values with the specified pH, without considering the local environment.
+
+* *PDB2PQR* ([https://server.poissonboltzmann.org/](https://server.poissonboltzmann.org/)) is a specialised tool for adding hydrogens to proteins. It is available as both a command-line application and a web server. PDB2PQR supports protonation across a wide pH range and accounts for the local environment when determining protonation states. Its main limitation is that it only supports standard amino acids in proteins.
+
 
 # Bug reporting
 

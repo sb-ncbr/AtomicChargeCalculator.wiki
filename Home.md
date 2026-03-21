@@ -182,6 +182,10 @@ Since ACC III is not limited to a specific class of molecules, it does not autom
 
 * *PDB2PQR* ([https://server.poissonboltzmann.org/](https://server.poissonboltzmann.org/)) is a specialised tool for adding hydrogens to proteins. It is available as both a command-line application and a web server. PDB2PQR supports protonation across a wide pH range and accounts for the local environment when determining protonation states. Its main limitation is that it only supports standard amino acids in proteins.
 
+## Usage limits
+To ensure stable and fair access for all users, the public web API is subject to reasonable usage limits. Users requiring large-scale calculations are encouraged to use [ChargeFW2](https://github.com/sb-ncbr/ChargeFW2) locally.
+
+
 
 # Bug reporting
 
